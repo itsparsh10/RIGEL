@@ -1,0 +1,28 @@
+[ui]
+auto_open = true
+window_width = 1400
+window_height = 900
+
+[inference]
+context_size = 32768
+num_threads = 8
+num_gpu_layers = 100
+server_port = 8081
+# Auto-loaded on boot if present in models/ (empty = pick best installed)
+default_model = "SmolLM2-360M-Instruct-Q4_K_M.gguf"
+
+[portable]
+# Smallest starter model filename — bundle this with the USB for smoke tests
+sample_model = "SmolLM2-360M-Instruct-Q4_K_M.gguf"
+
+[memory]
+reserve_gb = 8.0
+max_models_in_memory = 3
+
+[paths]
+models_dir = "models"
+data_dir = "data"
+logs_dir = "logs"
+cache_dir = "cache"
+plugins_dir = "plugins"
+uploads_dir = "uploads"

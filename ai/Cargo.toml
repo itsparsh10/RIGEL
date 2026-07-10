@@ -1,0 +1,16 @@
+[package]
+name = "mark5_ai"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.39", features = ["sync", "macros", "rt-multi-thread", "process"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+mark5_system = { path = "../system" }
+chrono = "0.4"
+reqwest = { version = "0.12", features = ["json", "stream"] }
+parking_lot = "0.12"
+tracing = "0.1"

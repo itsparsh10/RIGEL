@@ -1,0 +1,51 @@
+# Rust build output
+/target/
+**/target/
+
+# Node (frontend dev deps — rebuild with npm install)
+frontend/node_modules/
+
+# Runtime data (regenerated on boot)
+data/*.db
+logs/
+uploads/*
+!uploads/.gitkeep
+cache/*
+!cache/.gitkeep
+vision_cache/
+.fastembed_cache/
+core/.fastembed_cache/
+
+# Model weights (download via Models page or scripts/)
+models/*.gguf
+models/.cache/
+
+# Runtime large directories
+runtime/llama.cpp/
+runtime/node/
+runtime/python/
+runtime/sqlite/
+
+# OS / IDE
+.DS_Store
+*.swp
+.vscode/
+
+# Python legacy
+**/__pycache__/
+*.pyc
+
+# Dev artifacts
+frontend/tsconfig.app.tsbuildinfo
+benchmark.json
+bug.txt
+doc.txt
+m.txt
+memory.txt
+mx.txt
+yy.txt
+zz.txt
+
+# Release zips
+*.zip
+PortableAI-release/

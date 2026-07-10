@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "launcher",
+    "core",
+    "storage",
+    "system",
+    "ai",
+    "performance",
+    "vision",
+    "tools",
+    "documents",
+    "memory"]
+resolver = "2"
