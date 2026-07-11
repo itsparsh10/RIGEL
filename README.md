@@ -1,15 +1,19 @@
 <div align="center">
 
-```text
+<pre>
 ██████╗ ██╗  ██████╗ ███████╗██╗     
 ██╔══██╗██║ ██╔════╝ ██╔════╝██║     
 ██████╔╝██║ ██║  ███╗█████╗  ██║     
 ██╔══██╗██║ ██║   ██║██╔══╝  ██║     
 ██║  ██║██║ ╚██████╔╝███████╗███████╗
 ╚═╝  ╚═╝╚═╝  ╚═════╝ ╚══════╝╚══════╝
-```
+</pre>
 
-### The Intelligence Layer for Personal Computing.
+<h3>The Intelligence Layer for Personal Computing.</h3>
+
+<p>Build. Remember. Reason. Anywhere.</p>
+
+</div>
 
 Build. Remember. Reason. Anywhere.
 
